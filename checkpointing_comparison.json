@@ -1,0 +1,18 @@
+{
+  "without_checkpointing": {
+    "peak_memory_gb": 0.0,
+    "epoch_times": [
+      0.4349539279937744
+    ],
+    "avg_epoch_time": 0.4349539279937744,
+    "total_epochs": 1
+  },
+  "with_checkpointing": {
+    "peak_memory_gb": 0.0,
+    "epoch_times": [
+      0.5885608196258545
+    ],
+    "avg_epoch_time": 0.5885608196258545,
+    "total_epochs": 1
+  }
+}
