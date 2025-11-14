@@ -1,13 +1,37 @@
-# Run the demo to test everything
-python demo.py
+# Decoder-Only Transformer
 
-# Train the model
-python train.py
+Transformer model for text generation.
 
-# Generate text with a trained model
-python infer.py --checkpoint outputs/checkpoint_best.pth --prompt "once upon a time"
+## Setup
 
-# Or use main.py directly with custom config
-python main.py --config hyperparams.yaml# ail861_assignment1
-# ail861_assignment1
-# AIL861_2024SIY7587_Assignment1
+```bash
+pip install -r requirements.txt
+```
+
+## Usage
+
+Train the model:
+```bash
+python main.py train
+```
+
+Run inference:
+```bash
+python main.py infer
+```
+
+Train and infer:
+```bash
+python main.py both
+```
+
+## Compare Checkpointing
+
+Compare training with and without gradient checkpointing:
+```bash
+python compare_checkpointing.py
+```
+
+## Configuration
+
+Edit `configs/hyperparams.yaml` to adjust model and training parameters.
